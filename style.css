@@ -1,0 +1,89 @@
+/* 1. IMPORTATION DE LA POLICE MODERNE (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5; /* Gris très doux, plus moderne que le blanc */
+    color: #2d3436;
+}
+
+/* 2. MODERNISATION DU TITRE */
+.h1.text-center {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; /* Texte en dégradé */
+    font-weight: 800;
+    margin-bottom: 40px !important;
+}
+
+/* 3. CARTES FLOTTANTES (Card) */
+.card {
+    border: none; /* On enlève les bordures grises moches */
+    border-radius: 20px; /* Coins très arrondis */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Ombre douce et large */
+    background: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+/* 4. CHAMPS DE FORMULAIRE STYLÉS */
+.form-control {
+    background-color: #f8f9fa;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    background-color: #fff;
+    border-color: #764ba2; /* Bordure violette au clic */
+    box-shadow: 0 0 0 4px rgba(118, 75, 162, 0.1); /* Halo lumineux doux */
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #636e72;
+    margin-bottom: 8px;
+}
+
+/* 5. BOUTONS MODERNES */
+.btn-primary, .btn-outline-primary {
+    border-radius: 50px; /* Boutons pilules */
+    padding: 8px 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #00b09b 0%, #96c93d 100%);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(150, 201, 61, 0.4);
+    transition: transform 0.2s;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px); /* Le bouton monte un peu au survol */
+    box-shadow: 0 6px 20px rgba(150, 201, 61, 0.6);
+}
+
+/* 6. LA ZONE DE PRÉVISUALISATION (Effet Feuille de papier) */
+#previewCV {
+    background-color: white;
+    /* On force le blanc pur pour le CV */
+}
+
+/* L'en-tête bleu du CV devient un dégradé pro */
+.bg-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* 7. LA PHOTO */
+#previewPhoto {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: 3px solid rgba(255,255,255,0.8) !important;
+}
