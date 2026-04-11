@@ -1,18 +1,14 @@
+# g-n-rateur_cv
 
-# ⚽ Appli Prono (Pro-Foot AI)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ## 📝 Description
-Application avancée d'analyse et de pronostics pour le football. Basée sur le modèle de Dixon-Coles et différents algorithmes d'ELO, l'application estime la force des équipes pour calculer des prévisions de score viables.
+Une application web pratique permettant de générer automatiquement un CV stylisé. Remplissez simplement vos informations professionnelles, et l'application s'occupe de la mise en forme.
 
 ## 🚀 Fonctionnalités
-- Interfaces dynamiques et responsives avec **Streamlit**.
-- Algorithmes pointus de prédiction.
-- Suggestions de paris à forte valeur (Value Bets).
+- Formulaire dynamique de saisie de données.
+- Prévisualisation en temps réel.
+- Exportation facile (souvent via fonction native du navigateur pour imprimer en PDF).
 
-## 🛠️ Requirements & Lancement
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+## 💡 Utilisations
+Ouvrir l'application dans n'importe quel navigateur web moderne.
